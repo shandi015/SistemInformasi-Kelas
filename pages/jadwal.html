@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal - RY</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">
+            <img src="../assets/img/logo_kelas.jpeg" alt="Logo">
+            <span>Kelas RY - 2023</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="jadwal.html">Jadwal</a></li>
+            <li><a href="anggota.html">Anggota</a></li>
+            <li><a href="../index.html" class="logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="jadwal-section">
+
+        <!-- TOGGLE -->
+        <div class="jadwal-toggle">
+            <button class="active" onclick="showJadwal('kuliah')">Kuliah</button>
+            <button onclick="showJadwal('uts')">UTS</button>
+            <button onclick="showJadwal('uas')">UAS/UPM</button>
+        </div>
+
+        <!-- JADWAL KULIAH -->
+        <div id="kuliah" class="jadwal-content active">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Ruang</th>
+                            <th>Jam</th>
+                            <th>Mata Kuliah</th>
+                            <th>Dosen Pengampu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Selasa</td>
+                            <td rowspan="2">R.5.3-4</td>
+                            <td>08:40 - 10:20</td>
+                            <td>Pemrograman Web Dasar</td>
+                            <td>Sri Melati Sagita, S.Kom., M.M.S.I.</td>
+                        </tr>
+                        <tr>
+                            <td>10:20 - 12:00</td>
+                            <td>Kewirausahaan</td>
+                            <td>Kiki Ismanti, S.E, M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Rabu</td>
+                            <td rowspan="2">R.5.3-4</td>
+                            <td>12:00 - 14:30</td>
+                            <td>Teori Bahasa Automata</td>
+                            <td>Ega Shela Marsiani, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td>14:30 - 17:00</td>
+                            <td>Sistem Operasi</td>
+                            <td>Dr. Maria Cleopatra, S.Kom., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Kamis</td>
+                            <td rowspan="2">R.5.3-2</td>
+                            <td>12:00 - 14:30</td>
+                            <td>Pemrograman Berorientasi Objek</td>
+                            <td>Rudi Prasetya, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td>14:30 - 17:00</td>
+                            <td>Ilmu Sosial dan Budaya Dasar</td>
+                            <td>Laksita Nirmala Putri S.A.P., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Jumat</td>
+                            <td rowspan="2">R.5.3-2</td>
+                            <td>07:00 - 09:10</td>
+                            <td>Statistika Lanjut</td>
+                            <td>Nurmala Dewi Qadarsih, S.T., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>09:10 - 10:50</td>
+                            <td>Kecakapan Antar Personal (Interpersonal Skill)</td>
+                            <td>Putri Dina Mardina, M.Kom.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- UTS -->
+        <div id="uts" class="jadwal-content">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Daring/Luring</th>
+                            <th>Jam</th>
+                            <th>Mata Kuliah</th>
+                            <th>Dosen Pengampu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Rabu, 29 Oktober 2025</td>
+                            <td rowspan="2">Luring</td>
+                            <td>08:00</td>
+                            <td>Pemrograman Berorientasi Objek</td>
+                            <td>Rudi Prasetya, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td>10:20</td>
+                            <td>Sistem Operasi</td>
+                            <td>Dr. Maria Cleopatra, S.Kom., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Kamis, 30 Oktober 2025</td>
+                            <td rowspan="2">Luring</td>
+                            <td>08:00</td>
+                            <td>Teori Bahasa Automata</td>
+                            <td>Ega Shela Marsiani, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td>10:20</td>
+                            <td>Statistika Lanjut</td>
+                            <td>Nurmala Dewi Qadarsih, S.T., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Senin, 3 November 2025</td>
+                            <td rowspan="2">Daring</td>
+                            <td>13:00</td>
+                            <td>Ilmu Sosial dan Budaya Dasar</td>
+                            <td>Laksita Nirmala Putri S.A.P., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>15:30</td>
+                            <td>Kecakapan Antar Personal (Interpersonal Skill)</td>
+                            <td>Putri Dina Mardina, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Selasa, 4 November 2025</td>
+                            <td rowspan="2">Daring</td>
+                            <td>08:00</td>
+                            <td>Kewirausahaan</td>
+                            <td>Kiki Ismanti, S.E, M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>10:20</td>
+                            <td>Pemrograman Web Dasar</td>
+                            <td>Sri Melati Sagita, S.Kom., M.M.S.I.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- UAS -->
+        <div id="uas" class="jadwal-content">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Daring/Luring</th>
+                            <th>UAS/UPM</th>
+                            <th>Jam</th>
+                            <th>Mata Kuliah</th>
+                            <th>Dosen Pengampu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Selasa, 6 Januari 2025</td>
+                            <td rowspan="2">Luring</td>
+                            <td rowspan="2">UAS</td>
+                            <td>08:00</td>
+                            <td>Pemrograman Berorientasi Objek</td>
+                            <td>Rudi Prasetya, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td>10:20</td>
+                            <td>Statistika Lanjut</td>
+                            <td>Nurmala Dewi Qadarsih, S.T., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Kamis, 8 Januari 2025</td>
+                            <td rowspan="2">Daring</td>
+                            <td rowspan="2">UAS</td>
+                            <td>13:00</td>
+                            <td>Ilmu Sosial dan Budaya Dasar</td>
+                            <td>Laksita Nirmala Putri S.A.P., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>15:30</td>
+                            <td>Kecakapan Antar Personal (Interpersonal Skill)</td>
+                            <td>Putri Dina Mardina, M.Kom.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Jumat, 9 Januari 2025</td>
+                            <td rowspan="2">Daring</td>
+                            <td rowspan="2">UAS</td>
+                            <td>08:00</td>
+                            <td>Kewirausahaan</td>
+                            <td>Kiki Ismanti, S.E, M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>09:45</td>
+                            <td>Pemrograman Web Dasar</td>
+                            <td>Sri Melati Sagita, S.Kom., M.M.S.I.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Selasa, 20 Januari 2025</td>
+                            <td rowspan="2">Luring</td>
+                            <td rowspan="2">UPM</td>
+                            <td>13:30</td>
+                            <td>Sistem Operasi</td>
+                            <td>Dr. Maria Cleopatra, S.Kom., M.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>16:00</td>
+                            <td>Teori Bahasa Automata</td>
+                            <td>Ega Shela Marsiani, M.Kom.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="../assets/js/jadwal.js"></script>
+
+
+</body>
+
+</html>
